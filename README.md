@@ -1,8 +1,8 @@
 # 🤟 ASL Bridge — Bidirectional ASL ↔ Audio Translation
 
-**Fully local. No cloud APIs. No billing. Runs on-device.**
+**Runs on your machine. No billing.** Sign recognition and text-to-speech run on-device. Speech-to-text tries Google's free web speech API first and falls back to offline PocketSphinx.
 
-ASL Bridge is a real-time, bidirectional American Sign Language translation system that operates entirely on your local machine using computer vision and deep learning.
+ASL Bridge is a real-time, bidirectional American Sign Language translation system that runs on your local machine using computer vision and deep learning.
 
 ---
 
@@ -15,7 +15,7 @@ ASL Bridge is a real-time, bidirectional American Sign Language translation syst
 - ⚡ Target latency: <50ms per frame
 
 ### Mode B: Voice → Signs
-- 🎤 Speech-to-text via SpeechRecognition (offline capable)
+- 🎤 Speech-to-text via SpeechRecognition: Google's web speech API when online, PocketSphinx when offline (install `pocketsphinx` separately; it is not in `requirements.txt`)
 - 🤟 Animated ASL fingerspelling display
 - 📝 Real-time transcript
 
